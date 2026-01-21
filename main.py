@@ -1,0 +1,3 @@
+def maine():
+    pass
+maine()
